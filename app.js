@@ -11,7 +11,7 @@
   const STUDIO_EMAIL = "blackcompany3d@gmail.com";
   const YOUTUBE_SHOWREEL_ID = "kzJMCAqHCa0";
 
-  /* 1. Curated Whitelisted Non-NDA Portfolio Archive (8 Public Projects) */
+  /* 1. Curated Whitelisted Non-NDA Real Commissions (8 Public Projects) */
   const PROJECTS = [
     {
       id: "villa-cepaka-b",
@@ -27,12 +27,12 @@
       ],
       videoUrl: "https://drive.google.com/drive/folders/1IPunFe1XlMyNXo4Yiw2twE2mPdNJejv0",
       deliverables: {
-        en: "Double-Height Timber Gable Exterior, Kitchen, Living & Upper Suite Package",
-        id: "Fasad Atap Pelana Kayu Dua Lantai, Dapur, Ruang Keluarga & Kamar Utama"
+        en: "Timber gable villa exterior & interior package",
+        id: "Paket eksterior & interior villa atap pelana kayu"
       },
       decision: {
-        en: "Locked double-height glazing mullions, overhanging tropical planter eaves, and warm timber ceiling soffits across 15 coordinated camera views.",
-        id: "Mengunci proporsi kusen kaca dua lantai, tanaman gantung pada tritisan balkon, dan plafon kayu hangat di 15 sudut kamera."
+        en: "Matched double-height window frames, overhanging planter eaves, and warm timber ceilings across 15 camera views.",
+        id: "Menjaga proporsi kusen kaca dua lantai, tritisan tanaman gantung, dan plafon kayu hangat di 15 sudut kamera."
       }
     },
     {
@@ -48,12 +48,12 @@
       ],
       videoUrl: "https://drive.google.com/drive/folders/1P32piv9P3My5pujQZ_c2fpM03aKaIw7z",
       deliverables: {
-        en: "Board-Formed Concrete Twilight Exterior, Daylight Massing Stills & 3D Walkthrough",
-        id: "Eksterior Senja Beton Ekspos, Studi Cahaya Siang & Video Walkthrough 3D"
+        en: "Exposed concrete twilight, daylight stills & walkthrough",
+        id: "Eksterior beton ekspos senja, siang & video walkthrough"
       },
       decision: {
-        en: "Balanced raw board-formed concrete planes against warm 2700K recessed interior illumination for both twilight and clear daylight approvals.",
-        id: "Menyeimbangkan bidang beton ekspos terhadap pendaran lampu interior 2700K pada suasana senja maupun siang hari."
+        en: "Balanced raw concrete walls against warm interior lighting so both twilight and daylight options cleared owner approval.",
+        id: "Menyeimbangkan dinding beton ekspos dengan lampu hangat ruang untuk persetujuan suasana senja maupun siang."
       }
     },
     {
@@ -69,12 +69,12 @@
       ],
       videoUrl: "",
       deliverables: {
-        en: "Warm Minimalist Courtyard Villa Exterior, Living Pavilion & Material Studies",
-        id: "Eksterior Villa Courtyard Minimalis Hangat, Ruang Keluarga & Studi Material"
+        en: "Courtyard villa exterior, living room & material study",
+        id: "Eksterior villa courtyard, ruang keluarga & studi material"
       },
       decision: {
-        en: "Aligned architect, contractor, and owner on natural limestone plaster, warm timber joinery, and tropical courtyard daylighting before fit-out.",
-        id: "Menyelaraskan arsitek, kontraktor, dan pemilik pada tekstur batu alam, kayu hangat, dan pencahayaan alami courtyard sebelum pengerjaan interior."
+        en: "Helped architect, contractor, and owner agree on stone plaster, wood tones, and daylight before fit-out began.",
+        id: "Membantu arsitek, kontraktor, dan owner menyepakati batu alam, warna kayu, serta cahaya alami sebelum interior dimulai."
       }
     },
     {
@@ -88,12 +88,12 @@
       ],
       videoUrl: "",
       deliverables: {
-        en: "Triple-Gable Tropical Villa Facade, Timber Gates & Evening Elevation Study",
-        id: "Fasad Villa Tropis Tiga Pelana, Gerbang Kayu & Studi Tampak Depan"
+        en: "Triple-gable villa facade & timber gate study",
+        id: "Studi fasad villa tiga pelana & gerbang kayu"
       },
       decision: {
-        en: "Tested triple-gable roofline rhythm, tall black-framed glazing, timber ceiling soffits, and perimeter wall lighting across a compact urban Kuta site.",
-        id: "Menguji irama atap tiga pelana, bukaan kaca tinggi berbingkai hitam, plafon kayu hangat, serta pencahayaan dinding pagar di lahan Kuta."
+        en: "Tested the triple-gable roofline, tall black-framed glass, and evening gate lighting on a compact Kuta plot.",
+        id: "Menguji irama atap tiga pelana, kaca tinggi berbingkai hitam, dan lampu pagar malam di lahan Kuta."
       }
     },
     {
@@ -109,12 +109,12 @@
       ],
       videoUrl: "https://drive.google.com/drive/folders/17wbeoyNkaYhcfGtJzZBy0eoazoPSBBds",
       deliverables: {
-        en: "Riverfront Boutique Exterior, Rattan Suite Interiors & 3D Walkthrough Video",
-        id: "Eksterior Guest House Tepi Sungai, Interior Kamar Rotan & Video Walkthrough 3D"
+        en: "Riverfront exterior, rattan suites & walkthrough video",
+        id: "Eksterior tepi sungai, kamar rotan & video walkthrough"
       },
       decision: {
-        en: "Aligned multi-bay balcony proportions, custom rattan millwork, and pool terrace circulation for boutique hospitality pre-leasing.",
-        id: "Memastikan proporsi deretan balkon, detail furnitur rotan, dan sirkulasi teras kolam renang untuk kebutuhan pemasaran hospitality."
+        en: "Kept balcony spacing, rattan joinery, and pool terrace flow consistent for hospitality pre-leasing.",
+        id: "Menjaga proporsi balkon, furnitur rotan, dan alur teras kolam renang untuk pemasaran sewa kamar."
       }
     },
     {
@@ -131,12 +131,12 @@
       ],
       videoUrl: "https://drive.google.com/drive/folders/1lPYdxWn61vwdHKYCyvpwFT-jylM-5JHh",
       deliverables: {
-        en: "4m Archway Courtyard (Day & Night), Skylight Bathroom, Suite Stills & Walkthrough",
-        id: "Courtyard Lengkung 4m (Siang & Malam), Kamar Mandi Skylight, Kamar Tidur & Video"
+        en: "4m arch courtyard (day & night), suite stills & video",
+        id: "Courtyard lengkung 4m (siang & malam), kamar & video"
       },
       decision: {
-        en: "Tested identical camera geometry across harsh tropical noon and 2700K architectural night lighting around the signature semicircular archway.",
-        id: "Menguji geometri bukaan lengkung 4 meter pada terik matahari siang serta pencahayaan malam 2700K dari titik kamera yang sama."
+        en: "Checked the exact same camera across midday Bali sun and warm night lighting around the 4m curved opening.",
+        id: "Menguji kamera yang sama di terik matahari siang Bali dan lampu hangat malam pada bukaan lengkung 4m."
       }
     },
     {
@@ -152,12 +152,12 @@
       ],
       videoUrl: "",
       deliverables: {
-        en: "Contemporary Balinese Residence Exterior, Carved Stone Gate & Streetscape Stills",
-        id: "Eksterior Hunian Bali Kontemporer, Gerbang Batu Ukir & Tampak Jalan Siang Hari"
+        en: "Balinese residence exterior, carved stone gate & street view",
+        id: "Eksterior hunian Bali, gerbang batu ukir & tampak jalan"
       },
       decision: {
-        en: "Verified street-facing angkul-angkul gate proportions, natural paras stone relief, and roofline pitch directly from SketchUp working files.",
-        id: "Memvalidasi proporsi gerbang angkul-angkul, detail batu paras, dan kemiringan atap langsung dari model kerja SketchUp."
+        en: "Matched angkul-angkul gate proportions, carved paras stone relief, and roof pitch straight from SketchUp files.",
+        id: "Menyelaraskan proporsi gerbang angkul-angkul, ukiran batu paras, dan kemiringan atap langsung dari file SketchUp."
       }
     },
     {
@@ -174,12 +174,12 @@
       ],
       videoUrl: "",
       deliverables: {
-        en: "Bird's-Eye Residential Estate Masterplan, Main Boulevard Gate, Type 68 & 108 Units",
-        id: "Masterplan Udara Kawasan Hunian, Gerbang Utama Boulevard, Unit Tipe 68 & 108"
+        en: "Aerial estate masterplan, main gate, Type 68 & 108 units",
+        id: "Masterplan udara kawasan, gerbang utama, unit Tipe 68 & 108"
       },
       decision: {
-        en: "Mapped estate-wide road hierarchy, green pocket distribution, main gate arrival, and unit facade typologies into one sales package.",
-        id: "Memetakan hierarki jalan kawasan, ruang terbuka hijau, gerbang utama, dan variasi tipe rumah dalam satu paket pemasaran developer."
+        en: "Mapped estate roads, green areas, arrival gate, and house facades into one sales set for the developer.",
+        id: "Memetakan jalan kawasan, ruang hijau, gerbang utama, dan tipe fasad rumah dalam satu paket pemasaran developer."
       }
     }
   ];
@@ -190,85 +190,96 @@
       beforeSrc: "./assets/projects/compare-cepaka-wireframe.jpg",
       afterSrc: "./assets/projects/compare-cepaka-final.jpg",
       en: {
-        btn: "01 Clay & Wireframe",
-        beforeBadge: "Massing & Wireframe",
+        btn: "01 Model vs Final Render",
+        beforeBadge: "3D Model",
         afterBadge: "Final Render",
-        caption: "Villa Cepaka B, Tabanan · Double-height timber gable facade"
+        caption: "Villa Cepaka B, Tabanan · Timber gable facade"
       },
       id: {
-        btn: "01 Massa 3D & Wireframe",
-        beforeBadge: "Model 3D & Wireframe",
+        btn: "01 Model vs Render Final",
+        beforeBadge: "Model 3D",
         afterBadge: "Render Final",
-        caption: "Villa Cepaka B, Tabanan · Fasad atap pelana kayu dua lantai"
+        caption: "Villa Cepaka B, Tabanan · Fasad atap pelana kayu"
       }
     },
     lighting: {
       beforeSrc: "./assets/projects/rahime-cube-01.jpg",
       afterSrc: "./assets/projects/rahime-cube-02.jpg",
       en: {
-        btn: "02 Daylight vs 2700K Dusk",
-        beforeBadge: "Daylight Azimuth",
-        afterBadge: "2700K Dusk",
-        caption: "Dari: Rahime Cube · Same-camera daylight to night calibration"
+        btn: "02 Daylight vs Evening",
+        beforeBadge: "Daylight",
+        afterBadge: "Evening",
+        caption: "Dari: Rahime Cube · Same camera, day to night"
       },
       id: {
-        btn: "02 Siang vs Malam 2700K",
-        beforeBadge: "Siang Tropis",
-        afterBadge: "Malam 2700K",
-        caption: "Dari: Rahime Cube · Kalibrasi siang ke malam dari kamera yang sama"
+        btn: "02 Siang vs Malam",
+        beforeBadge: "Siang",
+        afterBadge: "Malam",
+        caption: "Dari: Rahime Cube · Kamera sama, siang ke malam"
       }
     }
   };
 
-  /* 3. Bilingual Copy Dictionary (EN + Anti-Translationese ID, Zero Em-Dash) */
+  /* 3. Process Visual Progression Assets (reuses verified local renders) */
+  const PROCESS_IMAGES = [
+    "./assets/projects/compare-cepaka-wireframe.jpg",
+    "./assets/projects/rahime-cube-01.jpg",
+    "./assets/projects/rahime-cube-02.jpg",
+    "./assets/projects/compare-cepaka-final.jpg"
+  ];
+
+  /* 4. Bilingual Copy Dictionary (Plain Client Language, Zero Em-Dash, Zero Buzzwords) */
   const COPY = {
     en: {
       meta: {
-        title: "BLACK RNDR | Architectural 3D Visualization Partner in Bali",
-        description: "Selected 2025/2026 architectural stills, 4K walkthrough films, and CAD-accurate visualization studies produced in Bali for contractors, architects, and developers worldwide."
+        title: "BLACK RNDR | Architectural 3D Visualization Studio in Bali",
+        description: "Selected 2025/2026 real architectural stills, 4K walkthrough films, and drawing-accurate 3D renders produced in Bali for contractors, architects, and developers worldwide."
       },
       nav: {
         sublabel: "Bali · 3D Studio",
         work: "Selected Works",
-        accuracy: "CAD Accuracy",
-        pillars: "Why Partner",
+        accuracy: "Plan to Render",
+        pillars: "Who We Support",
         services: "Services",
         process: "Process",
         faq: "FAQ",
         contact: "Contact",
-        cta: "Start a Brief"
+        cta: "Start a Brief",
+        menu: "Menu"
       },
       hero: {
-        overline: "Denpasar, Bali · 8.65° S · Architectural 3D Visualization",
+        overline: "Denpasar, Bali · Real 3D Commissions",
         serifHeadline: "Architectural Clarity, Rendered True",
-        subBody: "CAD-accurate 4K stills and walkthrough films produced in Bali for contractors, architects, and boutique developers worldwide.",
+        subBody: "Built directly from your DWG or SketchUp plans in Bali. Photorealistic 4K stills and walkthrough films checked by a Project Lead before delivery.",
         primaryCta: "Start a Brief",
         secondaryCta: "Watch Showreel",
-        plateCaption: "Tony Villa Bali · Twilight Study",
-        playReel: "Play Reel",
+        assurance: "Free 24h file check · Fixed scope before we start",
         showreelCaption: "Official Studio Showreel (3D Archviz, Walkthroughs & Commercial Motion)",
         kpis: [
           { value: "90+", label: "2025/2026 Archived Projects" },
-          { value: "7+ Yrs", label: "3D Visualization Experience" },
-          { value: "4-Point", label: "Mandatory Visual QC Gate" },
+          { value: "7+ Yrs", label: "Bali 3D Production Studio" },
+          { value: "4-Point", label: "Lead Review Per View" },
           { value: "3x", label: "Included Minor Revisions" }
         ]
       },
       work: {
         overline: "01 · Selected Works (2025/2026)",
-        titleLead: "Selected Architectural",
-        titleAccent: "& Commercial Works",
-        intro: "Whitelisted non-NDA projects delivered for contractors, design-build firms, architects, and hospitality developers across Bali, Indonesia, and international markets.",
+        titleLead: "Real Client Projects,",
+        titleAccent: "Not Concept Renders",
+        intro: "Public non-NDA commissions delivered for contractors, design-build firms, architects, and hospitality developers across Bali and Indonesia.",
         filters: {
           all: "All Works",
           villa: "Villa & Residential",
           hospitality: "Hospitality & Resort",
           masterplan: "Masterplan"
         },
-        qcBadge: "4-Point QC Verified",
-        viewCase: "Inspect",
-        watchVideo: "Watch Walkthrough Video",
+        qcBadge: "Lead QC Verified",
+        viewCase: "Open project",
+        watchVideo: "Watch Walkthrough Video ↗",
         requestSimilar: "Brief a Similar Scope",
+        emptyTitle: "No public projects in this category yet.",
+        emptyReset: "Show all works",
+        imgError: "Image preview unavailable",
         plateSingle: "plate",
         platePlural: "plates",
         videoTag: "Video",
@@ -280,186 +291,186 @@
         modalDecisionLabel: "Architectural Focus"
       },
       accuracy: {
-        overline: "02 · CAD Accuracy",
-        titleLead: "True to Your Drawings,",
-        titleAccent: "Calibrated for Tropical Light",
-        intro: "Drag the handle to compare raw architectural geometry against physically calibrated sunlight, water depth, and honest surface materials.",
-        beforeBadge: "Massing & Wireframe",
+        overline: "02 · Plan to Render",
+        titleLead: "True to Your Plans,",
+        titleAccent: "Lit for Tropical Reality",
+        intro: "Drag the handle to compare the raw 3D model against finished Bali daylight, pool water, and natural stone and timber.",
+        beforeBadge: "3D Model",
         afterBadge: "Final Render",
-        sliderAria: "Compare raw architectural geometry against final photorealistic render",
+        sliderAria: "Compare raw 3D model against final architectural render",
         callouts: [
           {
-            code: "+0.00 FFL · Geometry",
-            title: "Exact Floor Levels & Proportions",
-            body: "Roof overhangs, window mullions, and stair risers follow your DWG elevations and SketchUp model to the millimeter."
+            code: "01 · Exact Geometry",
+            title: "Walls, Roofs & Windows Match Plans",
+            body: "Overhangs, glazing frames, and stair steps follow your DWG elevations and SketchUp model without guesswork."
           },
           {
-            code: "2700K · Exposure",
-            title: "Balanced Tropical Sun & Interior Glow",
-            body: "Natural solar azimuth paired with warm interior lighting, keeping courtyard views crisp without blown-out glass."
+            code: "02 · Balanced Tropical Light",
+            title: "Natural Bali Sun & Warm Evening Glow",
+            body: "Real sun angles paired with warm interior lamps keep rooms bright and inviting without washed-out glass."
           },
           {
-            code: "PBR · Materiality",
-            title: "Honest Stone, Timber & Foliage",
-            body: "Calibrated limestone roughness, natural teak grain, realistic pool refraction, and layered tropical planting."
+            code: "03 · Honest Materials",
+            title: "Real Stone, Teak & Tropical Plants",
+            body: "Natural limestone, wood grain, clear pool water, and local planting tuned for how materials actually look on site."
           }
         ]
       },
       pillars: {
-        overline: "03 · Studio Partners",
-        statement: "Good visuals align owners before construction starts, absorb multi-view presentation deadlines, and keep your team focused on billable architecture.",
+        overline: "03 · Who We Support",
+        statement: "We turn your working drawings into clear decisions before construction starts, so owners sign off faster and site teams build what was agreed.",
         items: [
           {
             index: "01",
             audience: "Contractors & Design-Build",
             title: "Lock Owner Sign-Off Before Site Work",
-            body: "Test 2700K evening lighting, teak soffit junctions, and Bali stone textures in 3D before SPK so owners stop reopening decisions mid-build.",
-            proof: "Prevents mid-build material rework"
+            body: "Show evening lighting, teak ceilings, and Bali stone in 3D before signing SPK so owners stop changing materials mid-build.",
+            proof: "Cuts mid-build material rework"
           },
           {
             index: "02",
             audience: "Architecture & Interior Studios",
-            title: "Absorb Multi-View Presentation Deadlines",
-            body: "When internal renderers are booked or tender dates overlap, we step into your SketchUp, Revit, or DWG workflow with consistent framing.",
-            proof: "Clean SketchUp, Revit & DWG handoff"
+            title: "Extra Capacity When Deadlines Overlap",
+            body: "When your internal team is full, we plug directly into your SketchUp, Revit, or DWG files and keep camera framing consistent.",
+            proof: "Direct SketchUp, Revit & DWG handoff"
           },
           {
             index: "03",
             audience: "Boutique Property Developers",
-            title: "Launch Off-Plan Pre-Sales With Clarity",
-            body: "Turn approved DWG drawings into investor-ready hero stills, aerial views, and 4K villa walkthroughs for international off-plan buyers.",
+            title: "Sell Off-Plan Villas Clearly",
+            body: "Turn approved drawings into hero stills, aerial views, and 4K walkthroughs that international buyers understand immediately.",
             proof: "16:9 decks and 9:16 reels from one scene"
           },
           {
             index: "04",
             audience: "Overseas & White-Label Partners",
-            title: "Confidential White-Label Overflow",
-            body: "Operate under strict NDA. You keep full client ownership while we deliver structured clay previews, clean revisions, and final 4K plates.",
-            proof: "100% unwatermarked NDA protection"
+            title: "Confidential White-Label Delivery",
+            body: "We work strictly under NDA. You keep full client ownership while we send clean previews, revisions, and unwatermarked 4K files.",
+            proof: "Full NDA & unwatermarked files"
           }
         ]
       },
       services: {
-        overline: "04 · Services & SLA",
-        titleLead: "Structured Production Scopes",
-        titleAccent: "With Predictable Delivery Windows",
-        intro: "Every scope starts with a technical file check so turnaround dates and revision gates stay realistic from day one.",
+        overline: "04 · Services & Timing",
+        titleLead: "Clear Production Scopes",
+        titleAccent: "With Agreed Delivery Dates",
+        intro: "We check your files within 24 hours first so every delivery date and revision round stays realistic from day one.",
         selectScope: "Select in Brief",
         cards: [
           {
             index: "01",
             title: "Exterior & Interior Still Renders",
             sla: "5 to 10 working days",
-            specs: ["10 to 20 high-res views (Full HD / 4K)", "Daylight, golden hour & 2700K dusk moods", "Human 1.6m eye-level & architectural framing"],
+            specs: ["10 to 20 high-res views (Full HD / 4K)", "Daylight, golden hour & evening moods", "Natural 1.6m human eye-level framing"],
             delivIndex: 0
           },
           {
             index: "02",
-            title: "3D Walkthrough & Pre-Sales Animation",
+            title: "3D Walkthrough & Pre-Sales Video",
             sla: "14 to 20 working days",
-            specs: ["30s to 120s smooth 4K camera sequences", "16:9 presentation master + 9:16 vertical cut", "Bundled with 10 to 20 coordinated still renders"],
+            specs: ["30s to 120s smooth 4K camera sequences", "16:9 presentation master + 9:16 vertical cut", "Bundled with 10 to 20 matching still renders"],
             delivIndex: 1
           },
           {
             index: "03",
-            title: "Masterplan, Aerial & 360 Panorama",
+            title: "Masterplan, Aerial & 360 Tour",
             sla: "14 to 21 working days",
-            specs: ["Bird's-eye site context & topography", "3D architectural floorplans & unit types", "Interactive 360 panorama views for investors"],
+            specs: ["Bird's-eye site context & terrain", "3D floorplans & unit type facades", "Interactive 360 views for buyers"],
             delivIndex: 3
           },
           {
             index: "04",
             title: "Monthly Studio Overflow Partner",
             sla: "Weekly milestone drops",
-            specs: ["Dedicated recurring production queue", "Calibrated to your studio LUT & standards", "Strict white-label NDA with zero fixed overhead"],
+            specs: ["Dedicated recurring weekly queue", "Matched to your studio color & look", "Strict NDA with no fixed staff cost"],
             delivIndex: 4
           }
         ],
-        guardrail: "Included in every scope: up to 3 minor revision rounds, full usage rights upon final settlement, strict NDA confidentiality, and 90-day secure working-file archive. Schedule confirmed after 24-hour file check."
+        guardrail: "Included in every scope: up to 3 minor revision rounds, full usage rights upon final payment, NDA confidentiality, and 90-day working-file backup."
       },
       checklist: {
-        badge: "2027 Studio Resources",
-        title: "Pre-Construction 3D Audit Checklist & Studio SLA",
-        desc: "Download our 7-point Bali villa 3D & lighting inspection sheet or our 2027 white-label turnaround card before locking your tender visuals.",
+        badge: "Free 2027 Resources",
+        title: "Pre-Construction 3D Checklist & Studio SLA",
+        desc: "Download our 7-point Bali villa 3D inspection sheet or our 2027 white-label turnaround card before locking your tender visuals.",
         ctaChecklist: "7-Point 3D Checklist (PDF) ↗",
         ctaSla: "2027 Capabilities & SLA (PDF) ↗"
       },
       process: {
-        overline: "05 · Production Pipeline",
-        titleLead: "Four Controlled Stages,",
-        titleAccent: "Zero Last-Minute Surprises",
-        intro: "No frame reaches your client or investor deck until it clears our internal 4-Point Visual Quality Control inspection.",
+        overline: "05 · Process",
+        titleLead: "Four Steps, From Plans",
+        titleAccent: "To Final 4K Renders",
+        intro: "Our Project Lead checks every view against your drawings before it leaves our Denpasar studio.",
         steps: [
           {
             num: "01",
-            title: "File & Scope Check",
-            body: "Send your SketchUp/Revit model or DWG drawings, moodboard, and view list. We verify file readiness and confirm schedule windows within 24 hours.",
-            gate: "24h technical audit"
+            title: "Send Plans & File Check",
+            body: "Share your SketchUp, Revit, or DWG/PDF drawings plus a few material references. We confirm scope and dates within 24 hours.",
+            gate: "Free 24h file check"
           },
           {
             num: "02",
-            title: "3D Massing & Camera Lock",
-            body: "We assemble the architectural scene and share draft camera angles (1.6m eye-level and aerials) so you approve framing before shader work.",
-            gate: "Geometry & framing sign-off"
+            title: "3D Model & Camera Approval",
+            body: "We build the scene and share draft eye-level and aerial views so you lock composition before we spend time on lighting.",
+            gate: "Camera & layout sign-off"
           },
           {
             num: "03",
-            title: "Lighting, Materials & 3x Review",
-            body: "We calibrate sun direction, interior Kelvin temperatures, and surface textures, refining details through up to 3 structured minor revision rounds.",
+            title: "Lighting, Materials & Revisions",
+            body: "We add natural Bali sun, evening lamps, wood, stone, and plants, then refine details over up to 3 minor revision rounds.",
             gate: "Up to 3x minor revisions"
           },
           {
             num: "04",
-            title: "4-Point QC & Final 4K Delivery",
-            body: "After passing Project Lead quality inspection, final high-resolution stills and 4K video masters are delivered in an organized Google Drive archive.",
-            gate: "4K release + 90-day archive"
+            title: "Lead Check & 4K Delivery",
+            body: "After our Project Lead reviews every frame against your drawings, we deliver clean 4K stills and video in Google Drive.",
+            gate: "4K files + 90-day backup"
           }
         ],
-        qcTitle: "Mandatory 4-Point Visual QC Checklist",
-        qcSub: "Verified by our Project Lead before every client release",
+        qcTitle: "4-Point Review Before Delivery",
+        qcSub: "Checked by our Project Lead on every release",
         qcItems: [
-          { tag: "01", title: "Lighting & Exposure Balance" },
-          { tag: "02", title: "Honest PBR Materials & Bali Foliage" },
-          { tag: "03", title: "1.6m Eye-Level & 2-Point Verticals" },
-          { tag: "04", title: "100% CAD & Revision Alignment" }
+          { tag: "01", title: "Lighting & exposure balance" },
+          { tag: "02", title: "Accurate stone, wood & Bali plants" },
+          { tag: "03", title: "Level verticals & 1.6m eye height" },
+          { tag: "04", title: "Exact match to plans & notes" }
         ]
       },
       faq: {
-        overline: "06 · Partner FAQ",
+        overline: "06 · Questions",
         titleLead: "Practical Answers for",
         titleAccent: "Project Managers & Principals",
         items: [
           {
-            q: "What files do we need to share to start a scope check?",
-            a: "Ideally a 3D model (.skp, .rvt, .fbx, or .3ds) or 2D AutoCAD/PDF architectural drawings (plans, elevations, sections), plus a basic material reference board and target camera count. If you only have 2D CAD drawings, our team can handle full 3D architectural modeling as part of the scope."
+            q: "What files do we need to send first?",
+            a: "A 3D model (.skp, .rvt, .fbx, or .3ds) or 2D AutoCAD/PDF plans (floor plans, elevations, sections), plus a few material references and the view count you need. If you only have 2D plans, we can model the building in 3D for you."
           },
           {
-            q: "How do you scope timelines for new projects?",
-            a: "Turnaround scales by building footprint and view count: typically 5 to 10 working days for still render sets, and 14 to 20 working days for combined still and 4K walkthrough scopes. Share your model or drawings for an exact schedule check."
+            q: "Why do you take 5 to 10 days instead of 24 hours?",
+            a: "Fast overnight outputs often skip drawing checks and real Bali materiality. We model against your plans, match natural light and finishes carefully, and run a Project Lead review on every image before delivery."
           },
           {
-            q: "How do revisions work without derailing our presentation deadline?",
-            a: "Every standard scope includes up to 3 rounds of minor revisions covering material tweaks, lighting mood, foliage, and furniture styling. Because we lock camera angles and 3D geometry early in Step 02, late structural surprises are avoided."
+            q: "How do revisions work without missing our deadline?",
+            a: "Every scope includes up to 3 rounds of minor revisions for materials, lighting mood, plants, and furniture. Because we lock geometry and camera angles early in Step 02, late surprises stay out of the way."
           },
           {
-            q: "Can BLACK RNDR operate white-label under NDA for our firm?",
-            a: "Yes. Many of our partners are contractors, design-build studios, and overseas architecture practices. We sign strict NDAs, deliver unwatermarked master files for your client decks, and never publish NDA projects on our website or social channels."
+            q: "Can you work white-label under NDA for our firm?",
+            a: "Yes. We sign NDAs, deliver unwatermarked files ready for your client decks, and never publish NDA projects on our website or social channels."
           },
           {
-            q: "Who owns the usage rights, and how long do you store working files?",
-            a: "Full commercial and presentation rights transfer to you upon final settlement. We keep a secure backup of all working scenes on our studio servers for 90 days after delivery in case your team needs post-presentation adjustments."
+            q: "Who owns the final files and how long are backups kept?",
+            a: "Full commercial and presentation rights transfer to you on final payment. We keep a secure backup of working scenes for 90 days in case you need extra angles later."
           },
           {
-            q: "Can we book recurring monthly capacity instead of scoping project by project?",
-            a: "Yes. Our Monthly Studio Overflow Partner arrangement reserves dedicated weekly rendering allocation matched to your studio lighting and color standards, without the fixed overhead of full-time in-house 3D hires."
+            q: "Can we book monthly capacity instead of quoting per project?",
+            a: "Yes. Our Monthly Studio Overflow arrangement reserves weekly production capacity matched to your studio style, without adding full-time in-house salaries."
           }
         ]
       },
       brief: {
         overline: "07 · Project Brief",
-        titleLead: "Send Your Model or Drawings",
-        titleAccent: "For a 24-Hour Scope Check",
-        intro: "Configure your project parameters below to open a structured brief directly on WhatsApp or Email with our Denpasar studio team.",
+        titleLead: "Send Your Plans or Model",
+        titleAccent: "For a 24-Hour Check",
+        intro: "Pick your scope below to send a clear brief straight to our Denpasar team on WhatsApp or email.",
         localTimeLabel: "Local Studio Time",
         hoursLabel: "Studio Hours",
         slaPrefix: "Estimated window",
@@ -473,7 +484,7 @@
         ],
         fields: {
           name: "Your Name & Studio / Company",
-          namePlaceholder: "e.g. Alex Mercer / Studio Kuta",
+          namePlaceholder: "Your name / Studio or company",
           role: "Your Role",
           roles: [
             "Contractor / Design-Build",
@@ -500,7 +511,7 @@
             "Exterior & Interior 4K Stills",
             "Full Package (15-20 Stills + 4K Walkthrough)",
             "3D Walkthrough Animation Only",
-            "Masterplan / Aerial / 360 Panorama",
+            "Masterplan / Aerial / 360 Tour",
             "Monthly Studio Overflow Retainer"
           ],
           area: "Approximate Building Scale",
@@ -518,76 +529,80 @@
             "1 to 2 Months",
             "Flexible / Planning Stage"
           ],
-          notes: "Project Location, Drive Link, or Key Decisions to Lock",
-          notesPlaceholder: "e.g. 3BR villa in Bingin, SketchUp model ready on Drive, owner material sign-off next month..."
+          notes: "Project Location, Drive Link, or Notes",
+          notesPlaceholder: "Location, Google Drive link to plans, or presentation date..."
         },
         previewLabel: "Preview formatted brief",
-        submitWa: "Send Brief via WhatsApp",
-        submitEmail: "Send Brief via Email",
+        submitWa: "Send Brief via WhatsApp ↗",
+        submitEmail: "Send Brief via Email ↗",
         copyBtn: "Copy Brief",
-        copiedToast: "Brief copied to clipboard.",
+        copiedToast: "Copied: brief text is ready to paste.",
+        copyError: "Error: could not copy automatically. Open \"Preview formatted brief\" below to copy manually.",
         addressLabel: "Bali Studio",
         addressValue: "Jl. Sekar Jepun V No.23, Kesiman Kertalangu, Denpasar Timur, Bali 80237, Indonesia",
         hoursValue: "Mon to Sat, 09:00 to 18:00 WITA (GMT+8)",
-        waTemplateIntro: "Hello BLACK RNDR team, we would like to request a 24-hour scope & schedule check:"
+        waTemplateIntro: "Hello BLACK RNDR team, we would like a 24-hour file and schedule check for this project:"
       },
       footer: {
-        tagline: "Make your design look real. External 3D visualization partner for contractors, architects, and property developers.",
+        tagline: "External 3D visualization studio in Bali for contractors, architects, and property developers.",
         channelsLabel: "Studio Channels",
         mapsLink: "Open Studio in Google Maps ↗",
         showreelLink: "Showreel",
-        backTop: "Back to top ↑",
+        backTop: "Back to top",
         rights: "2026 BLACK RNDR Studio. All portfolio works shown with permission."
       }
     },
 
     id: {
       meta: {
-        title: "BLACK RNDR | Partner Visualisasi Arsitektur 3D di Bali",
-        description: "Galeri karya pilihan 2025/2026 berupa foto render 4K, film walkthrough, dan studi pencahayaan tropis dari studio kami di Bali untuk kontraktor, arsitek, serta developer."
+        title: "BLACK RNDR | Studio Visualisasi Arsitektur 3D di Bali",
+        description: "Galeri karya nyata 2025/2026 berupa foto render 4K, video walkthrough, dan visualisasi 3D sesuai gambar kerja dari studio kami di Bali untuk kontraktor, arsitek, serta developer."
       },
       nav: {
         sublabel: "Bali · Studio 3D",
         work: "Portofolio",
-        accuracy: "Akurasi CAD",
-        pillars: "Keunggulan B2B",
+        accuracy: "Gambar ke Render",
+        pillars: "Untuk Siapa",
         services: "Layanan",
-        process: "Alur Kerja",
+        process: "Proses",
         faq: "Tanya Jawab",
         contact: "Kontak",
-        cta: "Kirim Brief"
+        cta: "Kirim Brief",
+        menu: "Menu"
       },
       hero: {
-        overline: "Denpasar, Bali · 8.65° S · Visualisasi Arsitektur 3D",
+        overline: "Denpasar, Bali · Proyek Klien Nyata",
         serifHeadline: "Visual Arsitektur Presisi & Nyata",
-        subBody: "Foto render 4K dan video walkthrough sesuai gambar kerja, diproduksi di Bali untuk kontraktor, arsitek, serta developer properti.",
+        subBody: "Dibuat langsung dari gambar kerja DWG atau SketchUp Anda di Bali. Render 4K dan video walkthrough dicek Project Lead sebelum dikirim.",
         primaryCta: "Kirim Brief Proyek",
         secondaryCta: "Putar Showreel",
-        plateCaption: "Tony Villa Bali · Studi Senja",
-        playReel: "Putar Reel",
+        assurance: "Cek file gratis 24 jam · Jadwal & lingkup jelas di awal",
         showreelCaption: "Showreel Resmi Studio (Visualisasi Arsitektur 3D, Walkthrough & Komersial)",
         kpis: [
           { value: "90+", label: "Proyek Terdata 2025/2026" },
-          { value: "7+ Thn", label: "Pengalaman Render & Animasi 3D" },
-          { value: "4-Point", label: "Standar Audit Visual QC" },
-          { value: "3x", label: "Kuota Revisi Minor Gratis" }
+          { value: "7+ Thn", label: "Studio Produksi 3D di Bali" },
+          { value: "4-Point", label: "Cek Lead Tiap Gambar" },
+          { value: "3x", label: "Revisi Minor Termasuk" }
         ]
       },
       work: {
         overline: "01 · Portofolio Pilihan (2025/2026)",
-        titleLead: "Proyek Arsitektur",
-        titleAccent: "& Komersial Pilihan",
-        intro: "Rangkaian proyek non-NDA yang telah kami selesaikan bersama kontraktor, studio design-build, arsitek, dan developer di Bali, nasional, hingga klien internasional.",
+        titleLead: "Proyek Klien Nyata,",
+        titleAccent: "Bukan Render Konsep",
+        intro: "Proyek non-NDA yang sudah kami kerjakan bersama kontraktor, studio design-build, arsitek, dan developer di Bali serta Indonesia.",
         filters: {
           all: "Semua Proyek",
           villa: "Villa & Residensial",
           hospitality: "Hospitality & Resort",
           masterplan: "Masterplan"
         },
-        qcBadge: "Lulus Audit 4-Point QC",
-        viewCase: "Lihat Detail",
-        watchVideo: "Putar Video Walkthrough",
+        qcBadge: "Lulus Cek Lead",
+        viewCase: "Buka proyek",
+        watchVideo: "Putar Video Walkthrough ↗",
         requestSimilar: "Tanyakan Lingkup Serupa",
+        emptyTitle: "Belum ada proyek publik di kategori ini.",
+        emptyReset: "Tampilkan semua proyek",
+        imgError: "Pratinjau gambar gagal dimuat",
         plateSingle: "foto",
         platePlural: "foto",
         videoTag: "Video",
@@ -599,186 +614,186 @@
         modalDecisionLabel: "Fokus Arsitektural"
       },
       accuracy: {
-        overline: "02 · Akurasi CAD",
-        titleLead: "Mengikuti Gambar Kerja,",
+        overline: "02 · Gambar ke Render",
+        titleLead: "Sesuai Gambar Kerja,",
         titleAccent: "Terkalibrasi Cahaya Tropis",
-        intro: "Geser garis pembanding untuk melihat transisi dari model 3D mentah menuju bayangan matahari, kedalaman air kolam, dan tekstur material yang jujur.",
-        beforeBadge: "Model 3D & Wireframe",
+        intro: "Geser garis pembanding untuk melihat model 3D mentah berubah menjadi cahaya siang Bali, air kolam, batu alam, dan kayu yang nyata.",
+        beforeBadge: "Model 3D",
         afterBadge: "Render Final",
-        sliderAria: "Bandingkan model geometri awal dengan hasil render fotorealistik akhir",
+        sliderAria: "Bandingkan model 3D awal dengan hasil render arsitektur akhir",
         callouts: [
           {
-            code: "+0.00 FFL · Geometri",
-            title: "Elevasi & Proporsi Presisi",
-            body: "Lebar tritisan atap, kusen bukaan kaca, hingga tinggi anak tangga mengikuti ukuran DWG dan model SketchUp Anda secara presisi."
+            code: "01 · Geometri Sesuai",
+            title: "Dinding, Atap & Kusen Ikut Gambar",
+            body: "Tritisan atap, bingkai kaca, dan anak tangga mengikuti tampak DWG serta model SketchUp Anda tanpa menebak."
           },
           {
-            code: "2700K · Pencahayaan",
-            title: "Keseimbangan Cahaya Alami & Lampu Ruang",
-            body: "Arah matahari tropis dipadukan dengan lampu hangat 2700K sehingga area luar tetap jelas tanpa membuat kaca terlihat putih pecah."
+            code: "02 · Cahaya Tropis Seimbang",
+            title: "Matahari Bali & Lampu Hangat Malam",
+            body: "Arah cahaya alami dipadukan lampu ruang hangat sehingga interior jelas tanpa kaca tampak putih pecah."
           },
           {
-            code: "PBR · Materialitas",
-            title: "Kejujuran Tekstur Batu, Kayu & Lanskap",
-            body: "Kekasaran batu kapur, serat kayu jati, pantulan air kolam renang, serta kerapatan tanaman tropis Bali tampil sesuai spesifikasi material."
+            code: "03 · Material Jujur",
+            title: "Batu, Kayu Jati & Tanaman Lokal",
+            body: "Tekstur batu kapur, serat jati, kejernihan kolam, dan vegetasi Bali disesuaikan tampilan aslinya di lapangan."
           }
         ]
       },
       pillars: {
-        overline: "03 · Keunggulan B2B",
-        statement: "Visual yang tepat menyamakan persepsi owner sebelum konstruksi dimulai, menjaga tenggat presentasi multi-view, dan membuat tim Anda tetap fokus pada desain.",
+        overline: "03 · Untuk Siapa",
+        statement: "Kami mengubah gambar kerja Anda menjadi keputusan yang jelas sebelum pembangunan dimulai, sehingga owner cepat setuju dan tim lapangan membangun sesuai rencana.",
         items: [
           {
             index: "01",
             audience: "Kontraktor & Design-Build",
             title: "Kunci Persetujuan Owner Sebelum SPK",
-            body: "Uji lampu 2700K, sambungan plafon jati, dan batu paras langsung di 3D sebelum SPK agar owner tidak mengubah material saat tukang bekerja.",
-            proof: "Mencegah bongkar ulang di lapangan"
+            body: "Perlihatkan lampu malam, plafon jati, dan batu Bali di 3D sebelum tanda tangan SPK agar material tidak diubah saat tukang bekerja.",
+            proof: "Mengurangi bongkar ulang di lapangan"
           },
           {
             index: "02",
             audience: "Studio Arsitektur & Interior",
-            title: "Atasi Antrean View Saat Deadline Mepet",
-            body: "Saat tim internal penuh atau jadwal tender bertumpuk, kami masuk ke alur file SketchUp, Revit, atau DWG Anda dengan framing yang konsisten.",
-            proof: "Integrasi rapi SketchUp, Revit & DWG"
+            title: "Kapasitas Tambahan Saat Deadline Mepet",
+            body: "Saat tim internal penuh, kami langsung melanjutkan file SketchUp, Revit, atau DWG Anda dengan framing yang konsisten.",
+            proof: "Serah terima rapi SketchUp, Revit & DWG"
           },
           {
             index: "03",
             audience: "Developer Properti & Villa",
-            title: "Siapkan Materi Pre-Sales Sejak Tahap Gambar",
-            body: "Ubah denah DWG menjadi render utama, tampilan udara, dan walkthrough 4K agar calon pembeli maupun investor paham sebelum unit dibangun.",
+            title: "Jual Unit Off-Plan Dengan Jelas",
+            body: "Ubah gambar kerja menjadi foto utama, tampilan udara, dan video 4K yang langsung dipahami calon pembeli internasional.",
             proof: "Materi 16:9 & Reels 9:16 dari satu scene"
           },
           {
             index: "04",
-            audience: "Kemitraan White-Label & NDA",
-            title: "Dukungan Produksi Rahasia (White-Label)",
-            body: "Gambar kerja dan identitas klien Anda terlindungi NDA penuh. Hubungan owner tetap di tangan Anda, kami siapkan preview hingga file final 4K.",
-            proof: "File bersih tanpa watermark + NDA"
+            audience: "Mitra White-Label & NDA",
+            title: "Pengiriman Rahasia Tanpa Watermark",
+            body: "Kami bekerja penuh di bawah NDA. Hubungan klien tetap di tangan Anda, kami kirim preview hingga file 4K bersih.",
+            proof: "NDA penuh & file tanpa watermark"
           }
         ]
       },
       services: {
-        overline: "04 · Layanan & SLA",
-        titleLead: "Pilihan Lingkup Kerja",
-        titleAccent: "Dengan Jadwal Pengiriman Terukur",
-        intro: "Setiap proyek diawali pengecekan berkas kerja dan antrean studio agar estimasi jadwal kirim benar-benar realistis sejak hari pertama.",
+        overline: "04 · Layanan & Jadwal",
+        titleLead: "Lingkup Kerja Jelas",
+        titleAccent: "Dengan Tanggal Kirim Pasti",
+        intro: "Kami periksa file Anda dalam 24 jam terlebih dahulu agar jadwal kirim dan revisi benar-benar realistis sejak hari pertama.",
         selectScope: "Pilih ke Brief",
         cards: [
           {
             index: "01",
             title: "Render Foto Eksterior & Interior",
             sla: "5 sampai 10 hari kerja",
-            specs: ["10 s/d 20 sudut pandang resolusi tinggi (4K)", "Suasana siang, matahari sore & malam 2700K", "Komposisi sudut pandang manusia (1.6m)"],
+            specs: ["10 s/d 20 sudut resolusi tinggi (Full HD / 4K)", "Suasana siang, sore & malam", "Sudut pandang mata manusia 1.6m"],
             delivIndex: 0
           },
           {
             index: "02",
-            title: "Video Walkthrough & Paket Pre-Sales",
+            title: "Video Walkthrough & Pre-Sales",
             sla: "14 sampai 20 hari kerja",
-            specs: ["Animasi kamera halus durasi 30-120 detik", "Format presentasi 16:9 & vertikal 9:16", "Termasuk 10 s/d 20 foto render terkoordinasi"],
+            specs: ["Animasi halus 30 sampai 120 detik (4K)", "Master 16:9 + potongan vertikal 9:16", "Sudah termasuk 10 s/d 20 foto senada"],
             delivIndex: 1
           },
           {
             index: "03",
-            title: "Masterplan, Udara & Panorama 360",
+            title: "Masterplan, Udara & Tur 360",
             sla: "14 sampai 21 hari kerja",
-            specs: ["Bird's-eye view kawasan & kontur lahan", "Denah lantai 3D & variasi tipe unit", "Tur interaktif 360 derajat untuk investor"],
+            specs: ["Tampilan udara kawasan & kontur lahan", "Denah 3D & variasi fasad tipe unit", "Panorama interaktif 360 untuk pembeli"],
             delivIndex: 3
           },
           {
             index: "04",
             title: "Partner Overflow Studio Bulanan",
             sla: "Pengiriman mingguan",
-            specs: ["Alokasi antrean produksi rutin terdedikasi", "Menyesuaikan standar warna & cahaya studio Anda", "Kerahasiaan white-label NDA tanpa biaya tetap"],
+            specs: ["Antrean produksi rutin tiap minggu", "Menyesuaikan gaya warna studio Anda", "NDA ketat tanpa biaya gaji tetap"],
             delivIndex: 4
           }
         ],
-        guardrail: "Termasuk di setiap paket: maksimal 3x revisi minor gratis, hak pakai penuh setelah pelunasan, kerahasiaan NDA, dan arsip file kerja aman selama 90 hari. Jadwal pasti dikonfirmasi 24 jam setelah cek file."
+        guardrail: "Termasuk di setiap paket: maksimal 3x revisi minor gratis, hak pakai penuh setelah pelunasan, kerahasiaan NDA, dan cadangan file kerja 90 hari."
       },
       checklist: {
         badge: "Dokumen Gratis 2027",
-        title: "Checklist Audit 3D Pra-Konstruksi & SLA Studio",
-        desc: "Unduh lembar pemeriksaan 7 poin visual & pencahayaan villa Bali atau kartu estimasi waktu white-label 2027 sebelum mengunci materi tender Anda.",
+        title: "Checklist 3D Pra-Konstruksi & SLA Studio",
+        desc: "Unduh lembar pemeriksaan 7 poin visual villa Bali atau kartu estimasi waktu white-label 2027 sebelum mengunci materi tender Anda.",
         ctaChecklist: "Checklist 3D 7 Poin (PDF) ↗",
         ctaSla: "Kapabilitas & SLA 2027 (PDF) ↗"
       },
       process: {
-        overline: "05 · Alur Produksi",
-        titleLead: "Empat Tahap Terkontrol,",
-        titleAccent: "Bebas Kejutan Saat Deadline",
-        intro: "Tidak ada satu pun gambar yang dikirim ke meja klien Anda sebelum melewati pemeriksaan internal 4-Point Visual QC.",
+        overline: "05 · Proses",
+        titleLead: "Empat Tahap, Dari Gambar",
+        titleAccent: "Ke Render Final 4K",
+        intro: "Project Lead kami memeriksa setiap sudut terhadap gambar kerja Anda sebelum dikirim dari studio Denpasar.",
         steps: [
           {
             num: "01",
-            title: "Cek File & Lingkup Kerja",
-            body: "Kirimkan model SketchUp/Revit atau gambar kerja DWG, referensi material, dan daftar view. Kami memeriksa kesiapan file dan mengonfirmasi jadwal dalam 24 jam.",
-            gate: "Audit teknis 24 jam"
+            title: "Kirim Gambar & Cek File",
+            body: "Bagikan file SketchUp, Revit, atau DWG/PDF serta beberapa referensi material. Kami konfirmasi lingkup dan jadwal dalam 24 jam.",
+            gate: "Cek file gratis 24 jam"
           },
           {
             num: "02",
-            title: "Kunci Massa 3D & Sudut Kamera",
-            body: "Tim kami menyusun geometri bangunan dan mengirimkan draf sudut kamera (tinggi mata 1.6m maupun udara) agar komposisi disepakati sejak awal.",
-            gate: "Kunci geometri & framing"
+            title: "Model 3D & Kunci Kamera",
+            body: "Kami susun scene dan kirim draf sudut mata serta udara agar komposisi disepakati sebelum masuk tahap pencahayaan.",
+            gate: "Persetujuan sudut & massa"
           },
           {
             num: "03",
-            title: "Pencahayaan, Material & 3x Revisi",
-            body: "Kami mengatur arah matahari, lampu hangat interior, serta detail tekstur, lalu menyempurnakannya melalui maksimal 3 putaran revisi minor.",
+            title: "Cahaya, Material & Revisi",
+            body: "Kami atur matahari Bali, lampu malam, kayu, batu, dan tanaman, lalu sempurnakan lewat maksimal 3 putaran revisi minor.",
             gate: "Maksimal 3x revisi minor"
           },
           {
             num: "04",
-            title: "Audit 4-Point QC & Serah Terima 4K",
-            body: "Setelah lulus pemeriksaan Project Lead, seluruh foto resolusi tinggi dan video 4K diserahkan rapi melalui folder Google Drive proyek.",
-            gate: "Serah terima 4K + arsip 90 hari"
+            title: "Cek Lead & Kirim 4K",
+            body: "Setelah Project Lead mencocokkan tiap gambar dengan denah Anda, file 4K bersih dan video dikirim lewat Google Drive.",
+            gate: "File 4K + cadangan 90 hari"
           }
         ],
-        qcTitle: "Standar Wajib Audit Visual 4-Point QC",
-        qcSub: "Diperiksa langsung oleh Project Lead sebelum dikirim ke Anda",
+        qcTitle: "4 Poin Pemeriksaan Sebelum Kirim",
+        qcSub: "Dicek langsung oleh Project Lead di setiap pengiriman",
         qcItems: [
-          { tag: "01", title: "Arah Matahari & Eksposur Seimbang" },
-          { tag: "02", title: "Kejujuran Material PBR & Tanaman Bali" },
-          { tag: "03", title: "Tinggi Mata 1.6m & Garis Vertikal Tegak" },
-          { tag: "04", title: "100% Sesuai Gambar CAD & Catatan Revisi" }
+          { tag: "01", title: "Cahaya & eksposur seimbang" },
+          { tag: "02", title: "Batu, kayu & tanaman Bali sesuai" },
+          { tag: "03", title: "Garis vertikal tegak & tinggi 1.6m" },
+          { tag: "04", title: "Sesuai gambar kerja & catatan revisi" }
         ]
       },
       faq: {
-        overline: "06 · Pertanyaan Umum B2B",
+        overline: "06 · Tanya Jawab",
         titleLead: "Jawaban Praktis untuk",
         titleAccent: "Kontraktor, PM & Arsitek Prinsipal",
         items: [
           {
-            q: "File apa saja yang perlu kami kirim untuk mulai cek jadwal dan lingkup kerja?",
-            a: "Idealnya file 3D (.skp, .rvt, .fbx, atau .3ds) atau gambar kerja 2D AutoCAD/PDF (denah, tampak, potongan), ditambah referensi suasana/material dan perkiraan jumlah sudut pandang. Jika baru tersedia gambar 2D CAD, tim kami siap mengerjakan pemodelan 3D dari awal."
+            q: "File apa saja yang perlu kami kirim di awal?",
+            a: "Model 3D (.skp, .rvt, .fbx, atau .3ds) atau gambar kerja 2D AutoCAD/PDF (denah, tampak, potongan), ditambah referensi material dan perkiraan jumlah sudut. Jika baru ada 2D CAD, tim kami siap membuat model 3D-nya."
           },
           {
-            q: "Berapa lama estimasi pengerjaan untuk proyek baru?",
-            a: "Durasi pengerjaan menyesuaikan luas bangunan dan jumlah sudut pandang: rata-rata 5 sampai 10 hari kerja untuk paket foto render, dan 14 sampai 20 hari kerja untuk paket foto sekaligus video walkthrough 4K. Kirimkan file kerja Anda untuk kepastian jadwal."
+            q: "Kenapa pengerjaan butuh 5 sampai 10 hari, bukan 24 jam?",
+            a: "Hasil kilat semalam sering melewatkan cek gambar kerja dan keaslian material Bali. Kami menyesuaikan ukuran dengan denah, merapikan cahaya alami, dan memeriksa tiap gambar lewat Project Lead sebelum kirim."
           },
           {
-            q: "Bagaimana aturan revisi agar jadwal presentasi ke owner tidak molor?",
-            a: "Setiap paket mencakup maksimal 3 putaran revisi minor gratis untuk penyesuaian material, suasana lampu, lanskap, dan furnitur pendukung. Karena sudut kamera dan bentuk bangunan sudah dikunci pada Tahap 02, jadwal presentasi tetap terjaga."
+            q: "Bagaimana alur revisi agar jadwal presentasi aman?",
+            a: "Setiap paket termasuk maksimal 3 putaran revisi minor untuk material, suasana lampu, tanaman, dan furnitur. Karena bentuk bangunan dan kamera sudah dikunci pada Tahap 02, kejutan di akhir bisa dihindari."
           },
           {
-            q: "Apakah BLACK RNDR bisa bekerja sistem white-label dengan perjanjian NDA?",
-            a: "Bisa sepenuhnya. Mayoritas mitra kami adalah kontraktor, studio design-build, dan biro arsitektur. Kami menandatangani NDA, menyerahkan file bersih tanpa watermark studio kami untuk presentasi Anda, dan tidak pernah mengunggah proyek berstatus NDA ke publik."
+            q: "Apakah bisa kerja white-label dengan perjanjian NDA?",
+            a: "Bisa. Kami menandatangani NDA, menyerahkan file bersih tanpa watermark untuk presentasi Anda, dan tidak pernah mengunggah proyek NDA ke publik."
           },
           {
-            q: "Siapa pemegang hak pakai visual akhir dan berapa lama file kerja disimpan?",
-            a: "Hak pakai presentasi dan komersial berpindah sepenuhnya kepada Anda setelah pelunasan selesai. Seluruh file kerja kami simpan dengan aman di server studio selama 90 hari pasca-pengiriman jika sewaktu-waktu tim Anda memerlukan penyesuaian tambahan."
+            q: "Siapa pemilik hak pakai dan berapa lama cadangan disimpan?",
+            a: "Hak pakai penuh berpindah ke Anda setelah pelunasan. Kami menyimpan cadangan file kerja dengan aman selama 90 hari jika suatu saat butuh sudut tambahan."
           },
           {
-            q: "Apakah tersedia kerja sama retainer bulanan untuk tim dengan proyek rutin?",
-            a: "Tersedia. Skema Partner Overflow Bulanan memberikan kuota produksi mingguan terdedikasi yang mengikuti standar warna dan gaya visual studio Anda, jauh lebih efisien dibandingkan menambah beban tetap tim internal."
+            q: "Apakah tersedia kerja sama kapasitas bulanan?",
+            a: "Tersedia. Skema Partner Overflow Bulanan menyiapkan alokasi produksi mingguan sesuai standar gaya studio Anda tanpa menambah beban gaji tim tetap."
           }
         ]
       },
       brief: {
         overline: "07 · Brief Proyek",
-        titleLead: "Kirim Model atau Gambar Kerja",
-        titleAccent: "Untuk Cek Lingkup dalam 24 Jam",
-        intro: "Pilih detail kebutuhan proyek Anda di bawah ini untuk membuat pesan brief rapi yang langsung terhubung ke WhatsApp atau Email tim studio kami di Denpasar.",
+        titleLead: "Kirim Gambar atau Model",
+        titleAccent: "Untuk Cek 24 Jam",
+        intro: "Pilih kebutuhan Anda di bawah ini untuk mengirim brief rapi langsung ke tim kami di Denpasar lewat WhatsApp atau email.",
         localTimeLabel: "Waktu Studio Bali",
         hoursLabel: "Jam Operasional",
         slaPrefix: "Estimasi pengerjaan",
@@ -792,7 +807,7 @@
         ],
         fields: {
           name: "Nama Anda & Nama Studio / Perusahaan",
-          namePlaceholder: "Contoh: Pak Hendra / PT Bali Karya Konstruksi",
+          namePlaceholder: "Nama Anda / Nama studio atau perusahaan",
           role: "Peran Tim Anda",
           roles: [
             "Kontraktor / Design-Build",
@@ -819,7 +834,7 @@
             "Foto Render Eksterior & Interior 4K",
             "Paket Lengkap (15-20 Foto + Video Walkthrough 4K)",
             "Khusus Video Animasi Walkthrough 3D",
-            "Masterplan / Udara / Panorama 360",
+            "Masterplan / Udara / Tur 360",
             "Kerja Sama Retainer Overflow Bulanan"
           ],
           area: "Perkiraan Luas Bangunan / Skala",
@@ -837,41 +852,40 @@
             "1 sampai 2 Bulan",
             "Fleksibel / Tahap Perencanaan"
           ],
-          notes: "Lokasi Proyek, Link Google Drive, atau Catatan Khusus",
-          notesPlaceholder: "Contoh: Villa 3KT di Bingin, file SketchUp sudah siap di Drive, untuk persetujuan material owner awal bulan depan..."
+          notes: "Lokasi Proyek, Link Google Drive, atau Catatan",
+          notesPlaceholder: "Lokasi, link Google Drive gambar kerja, atau tanggal presentasi..."
         },
         previewLabel: "Pratinjau pesan brief",
-        submitWa: "Kirim Brief ke WhatsApp",
-        submitEmail: "Kirim Brief lewat Email",
+        submitWa: "Kirim Brief ke WhatsApp ↗",
+        submitEmail: "Kirim Brief lewat Email ↗",
         copyBtn: "Salin Brief",
-        copiedToast: "Teks brief berhasil disalin.",
+        copiedToast: "Tersalin: teks brief siap ditempel.",
+        copyError: "Error: gagal menyalin otomatis. Buka \"Pratinjau pesan brief\" di bawah untuk menyalin manual.",
         addressLabel: "Studio Bali",
         addressValue: "Jl. Sekar Jepun V No.23, Kesiman Kertalangu, Denpasar Timur, Bali 80237, Indonesia",
         hoursValue: "Senin s/d Sabtu, 09.00 s/d 18.00 WITA",
-        waTemplateIntro: "Halo tim BLACK RNDR, kami ingin mengecek lingkup kerja dan ketersediaan jadwal untuk proyek berikut:"
+        waTemplateIntro: "Halo tim BLACK RNDR, kami ingin cek file dan jadwal 24 jam untuk proyek berikut:"
       },
       footer: {
-        tagline: "Make your design look real. Partner visualisasi 3D eksternal untuk kontraktor, arsitek, dan developer properti.",
+        tagline: "Studio visualisasi 3D eksternal di Bali untuk kontraktor, arsitek, dan developer properti.",
         channelsLabel: "Kanal Studio",
         mapsLink: "Buka Lokasi di Google Maps ↗",
         showreelLink: "Showreel",
-        backTop: "Kembali ke atas ↑",
+        backTop: "Kembali ke atas",
         rights: "2026 BLACK RNDR Studio. Seluruh karya portofolio ditampilkan atas izin resmi."
       }
     }
   };
 
-  /* 4. Application State */
+  /* 5. Application State */
   const state = {
     lang: localStorage.getItem("br_lang") === "id" ? "id" : "en",
     theme: localStorage.getItem("br_theme") === "light" ? "light" : "dark",
     activeFilter: "all",
     compareMode: "wireframe",
     compareSplit: 50,
-    openFaqIndex: 0,
     activeProject: null,
     activeImageIndex: 0,
-    lastFocusedElement: null,
     brief: {
       roleIdx: 0,
       typeIdx: 0,
@@ -886,7 +900,7 @@
     return path.split(".").reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : null), obj);
   }
 
-  /* 5. Theme, Navbar Scroll State, Reveal Observer & Live Bali Clock */
+  /* 6. Theme, Scroll Navbar, Reveal Observer & Live Bali Clock */
   function applyTheme(theme) {
     state.theme = theme === "light" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", state.theme);
@@ -949,7 +963,7 @@
     }
   }
 
-  /* 6. Works Gallery Renderer (Asymmetric Monograph Grid) */
+  /* 7. Works Gallery Renderer (Monograph Grid + Empty & Error States + Lazy Priority) */
   function updateFilterCounts() {
     const counts = {
       all: PROJECTS.length,
@@ -960,6 +974,16 @@
     Object.keys(counts).forEach((key) => {
       const el = document.querySelector(`[data-filter-count="${key}"]`);
       if (el) el.textContent = String(counts[key]);
+    });
+  }
+
+  function attachImgFallback(img, container, fallbackText) {
+    img.addEventListener("error", () => {
+      container.classList.add("is-broken");
+      img.remove();
+      const msg = document.createElement("span");
+      msg.textContent = fallbackText;
+      container.appendChild(msg);
     });
   }
 
@@ -974,6 +998,27 @@
     grid.classList.toggle("is-all", state.activeFilter === "all");
     grid.classList.toggle("is-single", list.length === 1);
     grid.innerHTML = "";
+
+    if (!list.length) {
+      const empty = document.createElement("div");
+      empty.className = "br-empty-state";
+      const p = document.createElement("p");
+      p.textContent = dict.emptyTitle;
+      const reset = document.createElement("button");
+      reset.type = "button";
+      reset.className = "br-btn br-btn-secondary";
+      reset.textContent = dict.emptyReset;
+      reset.addEventListener("click", () => {
+        state.activeFilter = "all";
+        document.querySelectorAll("[data-filter]").forEach((b) => {
+          b.classList.toggle("is-active", b.getAttribute("data-filter") === "all");
+        });
+        renderWorksGrid();
+      });
+      empty.append(p, reset);
+      grid.appendChild(empty);
+      return;
+    }
 
     list.forEach((project, idx) => {
       const card = document.createElement("article");
@@ -997,9 +1042,11 @@
       img.src = project.images[0];
       img.alt = `${project.title} - ${project.location}`;
       img.decoding = "async";
-      if (idx < 2) img.loading = "eager";
+      // Keep below-the-fold cards lazy so the LCP hero image keeps priority
+      if (idx >= 2) img.loading = "lazy";
       img.width = 1600;
       img.height = 1000;
+      attachImgFallback(img, thumb, `${dict.imgError}: ${project.title}`);
       thumb.appendChild(img);
 
       const body = document.createElement("div");
@@ -1014,12 +1061,7 @@
       numSpan.className = "br-project-index";
       numSpan.textContent = String(idx + 1).padStart(2, "0");
       title.append(numSpan, document.createTextNode(project.title));
-
-      const arrow = document.createElement("span");
-      arrow.className = "br-project-arrow";
-      arrow.setAttribute("aria-hidden", "true");
-      arrow.textContent = "↗";
-      head.append(title, arrow);
+      head.appendChild(title);
 
       const subline = document.createElement("div");
       subline.className = "br-project-subline";
@@ -1042,7 +1084,7 @@
     });
   }
 
-  /* 7. Before / After Slider Controller */
+  /* 8. Before / After Slider Controller */
   function setCompareSplit(val) {
     const clamped = Math.max(0, Math.min(100, Number(val) || 0));
     state.compareSplit = clamped;
@@ -1086,7 +1128,29 @@
     }
   }
 
-  /* 8. Dynamic Editorial Sections Renderer */
+  /* 9. Dynamic Editorial Sections Renderer */
+  function renderFaqAccordion(items) {
+    const faqList = document.getElementById("faq-list");
+    if (!faqList) return;
+    faqList.innerHTML = "";
+    items.forEach((item, idx) => {
+      const details = document.createElement("details");
+      details.className = "br-faq-item";
+      if (idx === 0) details.open = true;
+
+      const summary = document.createElement("summary");
+      summary.className = "br-faq-trigger";
+      summary.textContent = item.q;
+
+      const panel = document.createElement("div");
+      panel.className = "br-faq-panel";
+      panel.textContent = item.a;
+
+      details.append(summary, panel);
+      faqList.appendChild(details);
+    });
+  }
+
   function renderStructuredSections() {
     const t = COPY[state.lang];
 
@@ -1158,7 +1222,7 @@
       });
     }
 
-    /* Services & SLA */
+    /* Services & Timing (no decorative arrow on internal Select button) */
     const servicesList = document.getElementById("services-grid");
     if (servicesList) {
       servicesList.innerHTML = "";
@@ -1192,7 +1256,7 @@
         const selectBtn = document.createElement("button");
         selectBtn.type = "button";
         selectBtn.className = "br-btn br-btn-secondary br-btn-sm";
-        selectBtn.textContent = `${t.services.selectScope} →`;
+        selectBtn.textContent = t.services.selectScope;
         selectBtn.addEventListener("click", () => {
           state.brief.delivIndices = [item.delivIndex];
           renderBriefControls();
@@ -1209,13 +1273,24 @@
     const guardrailEl = document.getElementById("services-guardrail");
     if (guardrailEl) guardrailEl.textContent = t.services.guardrail;
 
-    /* 4-Step Pipeline & QC Strip */
+    /* Visual 4-Step Process & QC Strip */
     const pipelineGrid = document.getElementById("pipeline-grid");
     if (pipelineGrid) {
       pipelineGrid.innerHTML = "";
-      t.process.steps.forEach((step) => {
+      t.process.steps.forEach((step, idx) => {
         const item = document.createElement("article");
         item.className = "br-step-item";
+
+        const thumb = document.createElement("div");
+        thumb.className = "br-step-thumb";
+        const img = document.createElement("img");
+        img.src = PROCESS_IMAGES[idx] || PROCESS_IMAGES[0];
+        img.alt = step.title;
+        img.loading = "lazy";
+        img.width = 640;
+        img.height = 400;
+        attachImgFallback(img, thumb, `${t.work.imgError}: ${step.title}`);
+        thumb.appendChild(img);
 
         const num = document.createElement("div");
         num.className = "br-step-num";
@@ -1233,7 +1308,7 @@
         gate.className = "br-step-gate";
         gate.textContent = step.gate;
 
-        item.append(num, title, desc, gate);
+        item.append(thumb, num, title, desc, gate);
         pipelineGrid.appendChild(item);
       });
     }
@@ -1254,48 +1329,11 @@
       });
     }
 
-    /* FAQ Accordion */
-    const faqList = document.getElementById("faq-list");
-    if (faqList) {
-      faqList.innerHTML = "";
-      t.faq.items.forEach((item, idx) => {
-        const isOpen = state.openFaqIndex === idx;
-        const wrap = document.createElement("div");
-        wrap.className = `br-faq-item${isOpen ? " is-open" : ""}`;
-
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "br-faq-trigger";
-        btn.setAttribute("aria-expanded", String(isOpen));
-        const panelId = `faq-panel-${idx}`;
-        btn.setAttribute("aria-controls", panelId);
-
-        const qSpan = document.createElement("span");
-        qSpan.textContent = item.q;
-        const icon = document.createElement("span");
-        icon.className = "br-faq-icon";
-        icon.setAttribute("aria-hidden", "true");
-        icon.textContent = isOpen ? "-" : "+";
-        btn.append(qSpan, icon);
-
-        const panel = document.createElement("div");
-        panel.id = panelId;
-        panel.className = "br-faq-panel";
-        if (!isOpen) panel.hidden = true;
-        panel.textContent = item.a;
-
-        btn.addEventListener("click", () => {
-          state.openFaqIndex = state.openFaqIndex === idx ? -1 : idx;
-          renderStructuredSections();
-        });
-
-        wrap.append(btn, panel);
-        faqList.appendChild(wrap);
-      });
-    }
+    /* Native <details> FAQ Accordion (rendered once per language switch) */
+    renderFaqAccordion(t.faq.items);
   }
 
-  /* 9. Interactive Project Brief Configurator */
+  /* 10. Interactive Project Brief Configurator */
   function populateSelect(selectEl, options, selectedIdx) {
     if (!selectEl) return;
     selectEl.innerHTML = "";
@@ -1389,7 +1427,6 @@
   function getEstimatedSlaText() {
     const b = COPY[state.lang].brief;
     const indices = state.brief.delivIndices;
-    // Priority: Masterplan (3) > Full Package (1) > Animation (2) > Retainer (4) > Stills (0)
     const priority = [3, 1, 2, 4, 0];
     const picked = priority.find((p) => indices.includes(p)) ?? 0;
     const windowText = b.slaHints[picked] || b.slaHints[0];
@@ -1464,7 +1501,7 @@
     }
   }
 
-  /* 10. Lightbox Case Study Modal & Showreel Modal */
+  /* 11. Native <dialog> Lightbox Case Study & Showreel Modals */
   function renderCaseModalGallery() {
     const p = state.activeProject;
     if (!p) return;
@@ -1528,38 +1565,20 @@
 
   function openCaseModal(projectId) {
     const found = PROJECTS.find((p) => p.id === projectId);
-    if (!found) return;
-    state.lastFocusedElement = document.activeElement;
+    const modal = document.getElementById("case-modal");
+    if (!found || !modal) return;
     state.activeProject = found;
     state.activeImageIndex = 0;
 
     populateCaseModalText();
     renderCaseModalGallery();
-
-    const modal = document.getElementById("case-modal");
-    if (modal) {
-      modal.hidden = false;
-      document.body.classList.add("br-modal-open");
-      document.getElementById("case-modal-close")?.focus();
-    }
-  }
-
-  function closeCaseModal() {
-    const modal = document.getElementById("case-modal");
-    if (modal && !modal.hidden) {
-      modal.hidden = true;
-      document.body.classList.remove("br-modal-open");
-      state.activeProject = null;
-      if (state.lastFocusedElement && typeof state.lastFocusedElement.focus === "function") {
-        state.lastFocusedElement.focus();
-      }
-    }
+    if (!modal.open) modal.showModal();
   }
 
   function openShowreelModal() {
-    state.lastFocusedElement = document.activeElement;
     const modal = document.getElementById("showreel-modal");
     const wrap = document.getElementById("showreel-frame-wrap");
+    if (!modal) return;
     if (wrap) {
       wrap.innerHTML = "";
       const iframe = document.createElement("iframe");
@@ -1569,27 +1588,28 @@
       iframe.allowFullscreen = true;
       wrap.appendChild(iframe);
     }
-    if (modal) {
-      modal.hidden = false;
-      document.body.classList.add("br-modal-open");
-      document.getElementById("showreel-modal-close")?.focus();
+    if (!modal.open) modal.showModal();
+  }
+
+  /* Safari fallback for <dialog closedby="any"> per modern-web-guidance */
+  function installDialogClosedByFallback() {
+    if ("closedBy" in HTMLDialogElement.prototype) return;
+    const outside = (e, dialog) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    for (const dialog of document.querySelectorAll('dialog[closedby="any"]')) {
+      let pressedOutside = false;
+      dialog.addEventListener("pointerdown", (e) => {
+        pressedOutside = outside(e, dialog);
+      });
+      dialog.addEventListener("pointerup", (e) => {
+        if (pressedOutside && outside(e, dialog)) dialog.close();
+      });
     }
   }
 
-  function closeShowreelModal() {
-    const modal = document.getElementById("showreel-modal");
-    const wrap = document.getElementById("showreel-frame-wrap");
-    if (wrap) wrap.innerHTML = "";
-    if (modal && !modal.hidden) {
-      modal.hidden = true;
-      document.body.classList.remove("br-modal-open");
-      if (state.lastFocusedElement && typeof state.lastFocusedElement.focus === "function") {
-        state.lastFocusedElement.focus();
-      }
-    }
-  }
-
-  /* 11. Full Bilingual i18n Synchronization */
+  /* 12. Full Bilingual i18n Synchronization */
   function applyLanguage(lang) {
     state.lang = lang === "id" ? "id" : "en";
     localStorage.setItem("br_lang", state.lang);
@@ -1623,9 +1643,10 @@
     if (state.activeProject) populateCaseModalText();
   }
 
-  /* 12. Event Listeners & Initialization */
+  /* 13. Event Listeners & Initialization */
   function bindEvents() {
     window.addEventListener("scroll", updateNavbarScroll, { passive: true });
+    installDialogClosedByFallback();
 
     document.querySelectorAll(".br-lang-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1726,27 +1747,33 @@
       try {
         await navigator.clipboard.writeText(body);
         if (toast) {
+          toast.classList.remove("is-error");
           toast.textContent = COPY[state.lang].brief.copiedToast;
           setTimeout(() => {
-            toast.textContent = "";
-          }, 3000);
+            if (!toast.classList.contains("is-error")) toast.textContent = "";
+          }, 3500);
         }
       } catch (_err) {
-        if (toast) toast.textContent = body.slice(0, 48) + "...";
+        if (toast) {
+          toast.classList.add("is-error");
+          toast.textContent = COPY[state.lang].brief.copyError;
+        }
       }
     });
 
+    const showreelModal = document.getElementById("showreel-modal");
+    const caseModal = document.getElementById("case-modal");
+
     document.getElementById("open-showreel-btn")?.addEventListener("click", openShowreelModal);
-    document.getElementById("stage-showreel-btn")?.addEventListener("click", openShowreelModal);
-    document.getElementById("showreel-modal-close")?.addEventListener("click", closeShowreelModal);
-    document.getElementById("showreel-modal")?.addEventListener("click", (e) => {
-      if (e.target.id === "showreel-modal") closeShowreelModal();
+    showreelModal?.addEventListener("close", () => {
+      const wrap = document.getElementById("showreel-frame-wrap");
+      if (wrap) wrap.innerHTML = "";
     });
 
-    document.getElementById("case-modal-close")?.addEventListener("click", closeCaseModal);
-    document.getElementById("case-modal")?.addEventListener("click", (e) => {
-      if (e.target.id === "case-modal") closeCaseModal();
+    caseModal?.addEventListener("close", () => {
+      state.activeProject = null;
     });
+
     document.getElementById("case-prev-btn")?.addEventListener("click", () => {
       if (!state.activeProject) return;
       const len = state.activeProject.images.length;
@@ -1773,15 +1800,12 @@
         renderBriefControls();
         updateBriefPreview();
       }
-      closeCaseModal();
+      caseModal?.close();
       document.getElementById("brief")?.scrollIntoView({ behavior: "smooth" });
     });
 
     window.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") {
-        closeCaseModal();
-        closeShowreelModal();
-      } else if (state.activeProject && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+      if (caseModal?.open && state.activeProject && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
         const len = state.activeProject.images.length;
         state.activeImageIndex = e.key === "ArrowRight"
           ? (state.activeImageIndex + 1) % len
