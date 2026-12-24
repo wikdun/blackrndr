@@ -123,13 +123,30 @@
     <section id="hero" class="br-hero">
       <div class="br-hero-canvas">
         <img
-          src="./assets/projects/tony-villa-01.jpg"
-          alt="Tony Villa Bali twilight concrete architectural visualization by BLACK RNDR"
+          src="./assets/video/hero-christian-villa-poster.jpg"
+          alt="Christian Villa Bali architectural 3D walkthrough frame by BLACK RNDR"
           class="br-hero-bg-img"
           width="1600"
-          height="1072"
+          height="900"
           fetchpriority="high"
         >
+        <video
+          id="hero-bg-video"
+          class="br-hero-bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="./assets/video/hero-christian-villa-poster.jpg"
+          width="1280"
+          height="720"
+          aria-hidden="true"
+          tabindex="-1"
+        >
+          <source src="./assets/video/hero-christian-villa-loop.webm" type="video/webm">
+          <source src="./assets/video/hero-christian-villa-loop.mp4" type="video/mp4">
+        </video>
         <div class="br-hero-scrim" aria-hidden="true"></div>
 
         <div class="br-container br-hero-content">
@@ -154,7 +171,23 @@
               </button>
             </div>
 
-            <p class="br-hero-assurance" data-i18n="hero.assurance">Free 24h file check · Fixed scope before we start</p>
+            <div class="br-hero-meta-row">
+              <p class="br-hero-assurance" data-i18n="hero.assurance">Free 24h file check · Fixed scope before we start</p>
+              <button
+                type="button"
+                id="hero-video-toggle"
+                class="br-hero-media-btn"
+                aria-label="Pause background video"
+              >
+                <svg id="hero-video-icon-pause" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>
+                </svg>
+                <svg id="hero-video-icon-play" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden>
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+                <span id="hero-video-toggle-label">Pause</span>
+              </button>
+            </div>
           </div>
         </div>
       </div>

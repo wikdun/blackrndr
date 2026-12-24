@@ -254,6 +254,10 @@
         primaryCta: "Start a Brief",
         secondaryCta: "Watch Showreel",
         assurance: "Free 24h file check · Fixed scope before we start",
+        videoPause: "Pause",
+        videoPlay: "Play",
+        videoPauseAria: "Pause background video",
+        videoPlayAria: "Play background video",
         showreelCaption: "Official Studio Showreel (3D Archviz, Walkthroughs & Commercial Motion)",
         kpis: [
           { value: "90+", label: "2025/2026 Archived Projects" },
@@ -577,6 +581,10 @@
         primaryCta: "Kirim Brief Proyek",
         secondaryCta: "Putar Showreel",
         assurance: "Cek file gratis 24 jam · Jadwal & lingkup jelas di awal",
+        videoPause: "Jeda",
+        videoPlay: "Putar",
+        videoPauseAria: "Jeda video latar",
+        videoPlayAria: "Putar video latar",
         showreelCaption: "Showreel Resmi Studio (Visualisasi Arsitektur 3D, Walkthrough & Komersial)",
         kpis: [
           { value: "90+", label: "Proyek Terdata 2025/2026" },
@@ -886,6 +894,8 @@
     compareSplit: 50,
     activeProject: null,
     activeImageIndex: 0,
+    heroVideoUserPaused: false,
+    heroVideoInView: true,
     brief: {
       roleIdx: 0,
       typeIdx: 0,
@@ -1575,10 +1585,132 @@
     if (!modal.open) modal.showModal();
   }
 
+  function syncHeroVideoToggleUI() {
+    const video = document.getElementById("hero-bg-video");
+    const btn = document.getElementById("hero-video-toggle");
+    const label = document.getElementById("hero-video-toggle-label");
+    const pauseIcon = document.getElementById("hero-video-icon-pause");
+    const playIcon = document.getElementById("hero-video-icon-play");
+    if (!video || !btn || !label) return;
+
+    const copy = COPY[state.lang].hero;
+    const isPaused = video.paused;
+    label.textContent = isPaused ? copy.videoPlay : copy.videoPause;
+    btn.setAttribute("aria-label", isPaused ? copy.videoPlayAria : copy.videoPauseAria);
+    if (pauseIcon) pauseIcon.toggleAttribute("hidden", isPaused);
+    if (playIcon) playIcon.toggleAttribute("hidden", !isPaused);
+  }
+
+  function shouldAutoplayHeroVideo() {
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const saveData = Boolean(navigator.connection && navigator.connection.saveData);
+    const showreelOpen = Boolean(document.getElementById("showreel-modal")?.open);
+    return !state.heroVideoUserPaused && state.heroVideoInView && !document.hidden && !reducedMotion && !saveData && !showreelOpen;
+  }
+
+  function initHeroVideo() {
+    const video = document.getElementById("hero-bg-video");
+    const btn = document.getElementById("hero-video-toggle");
+    const hero = document.getElementById("hero");
+    if (!video || !btn) return;
+
+    video.muted = true;
+    video.playsInline = true;
+
+    const markReady = () => {
+      video.classList.add("is-ready");
+      syncHeroVideoToggleUI();
+    };
+
+    if (video.readyState >= 2) markReady();
+    video.addEventListener("loadeddata", markReady);
+    video.addEventListener("playing", markReady);
+    video.addEventListener("play", syncHeroVideoToggleUI);
+    video.addEventListener("pause", syncHeroVideoToggleUI);
+
+    const sources = video.querySelectorAll("source");
+    const lastSource = sources[sources.length - 1];
+    const hideControlOnError = () => {
+      btn.hidden = true;
+      video.classList.remove("is-ready");
+    };
+    if (lastSource) {
+      lastSource.addEventListener("error", hideControlOnError);
+    }
+    video.addEventListener("error", () => {
+      if (video.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+        hideControlOnError();
+      }
+    });
+
+    const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const saveData = Boolean(navigator.connection && navigator.connection.saveData);
+
+    if (motionQuery.matches || saveData) {
+      video.pause();
+      syncHeroVideoToggleUI();
+    } else {
+      video.play().catch(() => syncHeroVideoToggleUI());
+    }
+
+    const onMotionChange = (e) => {
+      if (e.matches) {
+        video.pause();
+      } else if (shouldAutoplayHeroVideo()) {
+        video.play().catch(() => {});
+      }
+      syncHeroVideoToggleUI();
+    };
+    if (motionQuery.addEventListener) {
+      motionQuery.addEventListener("change", onMotionChange);
+    }
+
+    btn.addEventListener("click", () => {
+      if (video.paused) {
+        state.heroVideoUserPaused = false;
+        if (video.readyState >= 2) video.classList.add("is-ready");
+        video.play().catch(() => syncHeroVideoToggleUI());
+      } else {
+        state.heroVideoUserPaused = true;
+        video.pause();
+      }
+      syncHeroVideoToggleUI();
+    });
+
+    if (hero && "IntersectionObserver" in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            state.heroVideoInView = entry.isIntersecting;
+            if (!entry.isIntersecting) {
+              if (!video.paused) video.pause();
+            } else if (shouldAutoplayHeroVideo()) {
+              video.play().catch(() => {});
+            }
+          });
+        },
+        { threshold: 0.05 }
+      );
+      io.observe(hero);
+    }
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        if (!video.paused) video.pause();
+      } else if (shouldAutoplayHeroVideo()) {
+        video.play().catch(() => {});
+      }
+    });
+
+    syncHeroVideoToggleUI();
+  }
+
   function openShowreelModal() {
     const modal = document.getElementById("showreel-modal");
     const wrap = document.getElementById("showreel-frame-wrap");
     if (!modal) return;
+    const heroVideo = document.getElementById("hero-bg-video");
+    if (heroVideo && !heroVideo.paused) heroVideo.pause();
     if (wrap) {
       wrap.innerHTML = "";
       const iframe = document.createElement("iframe");
@@ -1640,6 +1772,7 @@
     applyCompareStudy();
     renderBriefControls();
     updateBriefPreview();
+    syncHeroVideoToggleUI();
     if (state.activeProject) populateCaseModalText();
   }
 
@@ -1768,6 +1901,10 @@
     showreelModal?.addEventListener("close", () => {
       const wrap = document.getElementById("showreel-frame-wrap");
       if (wrap) wrap.innerHTML = "";
+      const heroVideo = document.getElementById("hero-bg-video");
+      if (heroVideo && shouldAutoplayHeroVideo()) {
+        heroVideo.play().catch(() => {});
+      }
     });
 
     caseModal?.addEventListener("close", () => {
@@ -1833,6 +1970,7 @@
     applyLanguage(state.lang);
     setCompareSplit(50);
     bindEvents();
+    initHeroVideo();
     updateNavbarScroll();
     initRevealObserver();
     handleProjectHash();
