@@ -1601,11 +1601,15 @@
     if (playIcon) playIcon.toggleAttribute("hidden", !isPaused);
   }
 
+  function applyHeroMotionSpeed(video, reduced) {
+    if (!video) return;
+    video.playbackRate = reduced ? 0.5 : 1;
+  }
+
   function shouldAutoplayHeroVideo() {
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const saveData = Boolean(navigator.connection && navigator.connection.saveData);
     const showreelOpen = Boolean(document.getElementById("showreel-modal")?.open);
-    return !state.heroVideoUserPaused && state.heroVideoInView && !document.hidden && !reducedMotion && !saveData && !showreelOpen;
+    return !state.heroVideoUserPaused && state.heroVideoInView && !document.hidden && !saveData && !showreelOpen;
   }
 
   function initHeroVideo() {
@@ -1622,11 +1626,20 @@
       syncHeroVideoToggleUI();
     };
 
+    const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const saveData = Boolean(navigator.connection && navigator.connection.saveData);
+    applyHeroMotionSpeed(video, motionQuery.matches);
+
     if (video.readyState >= 2) markReady();
     video.addEventListener("loadeddata", markReady);
     video.addEventListener("playing", markReady);
     video.addEventListener("play", syncHeroVideoToggleUI);
     video.addEventListener("pause", syncHeroVideoToggleUI);
+    video.addEventListener("canplay", () => {
+      if (video.paused && shouldAutoplayHeroVideo()) {
+        video.play().catch(() => syncHeroVideoToggleUI());
+      }
+    });
 
     const sources = video.querySelectorAll("source");
     const lastSource = sources[sources.length - 1];
@@ -1643,10 +1656,7 @@
       }
     });
 
-    const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const saveData = Boolean(navigator.connection && navigator.connection.saveData);
-
-    if (motionQuery.matches || saveData) {
+    if (saveData) {
       video.pause();
       syncHeroVideoToggleUI();
     } else {
@@ -1654,9 +1664,8 @@
     }
 
     const onMotionChange = (e) => {
-      if (e.matches) {
-        video.pause();
-      } else if (shouldAutoplayHeroVideo()) {
+      applyHeroMotionSpeed(video, e.matches);
+      if (shouldAutoplayHeroVideo() && video.paused) {
         video.play().catch(() => {});
       }
       syncHeroVideoToggleUI();
